@@ -1,19 +1,25 @@
+
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta http-equiv="X-UA-Compatible" content="ie=edge">
-    <title>About Me</title>
+    <title>Contact Me</title>
+    <link rel="stylesheet" href="contact.css">
     <link rel="stylesheet" href="styles.css">
 </head>
 
-
 <body>
-    <!-- Navbar Section -->
+
+  <!-- Navbar Section -->
   <header>
     <nav class="navbar">
-        <div class="logo">MyPortfolio</div>
+        <div class="logo">
+            <span class="paw">&#128062;&#65038;</span> 
+            Y.E.S. Portfolio
+        </div>
         <button class="hamburger" aria-label="Toggle navigation">
             <span class="line"></span>
             <span class="line"></span>
@@ -22,6 +28,7 @@
                 <li><a href="index.html">Home</a></li>
                 <li><a href="about.html">About</a></li>
                 <li><a href="projects.html">Projects</a></li>
+                <li><a href="projects.html#research">Research</a></li>
                 <li><a href="contact.html">Contact</a></li>
             </ul>
         </button>
@@ -29,35 +36,99 @@
             <li><a href="index.html">Home</a></li>
             <li><a href="about.html">About</a></li>
             <li><a href="projects.html">Projects</a></li>
+            <li><a href="projects.html#research">Research</a></li>
             <li><a href="contact.html">Contact</a></li>
         </ul>
     </nav>
 </header>
 
 
- <!-- Hero Section -->
+    <!-- Contact Section -->
+ 
+<main class="contact-page">
 
+    <div class="contact-container">
 
-    <main>
-       <section class="contact">
-        <h2>Contact Me</h2>
-        <p style="text-align: center; margin-bottom: 20px;">I'd love to hear from you! Here's how you can reach me:</p>
-        
-        <div style="text-align: center; font-size: 18px;">
-            <p><strong>Email:</strong> <a href="mailto:y.e.smid@aumail.leidenuniv.nl">y.e.smid@umail.leidenuniv.nl</a></p>
-            <p><strong> University: </strong> Leiden University</p>
-            <p><strong>Location:</strong> Leiden, Netherlands</p>
-            <p><strong>Pronouns: </strong> She/Her</p>
-            <p><strong>LinkedIn: </strong> <a href="https://www.linkedin.com/in/yanna-smid-885714228/"> yanna-smid-885714228</a></p>
-            <p><strong>GitHub: </strong> <a href="https://github.com/YannaSmid"> YannaSmid</a></p>
+        <!-- Introduction -->
+        <div class="contact-heading">
+
+            <h1>Let's <span>connect</span> &#9835</h1>
+
+            <p>
+                Do you have questions, interesting projects or ideas?
+                I'd love to hear from you!
+            </p>
         </div>
-        </section>
-    </main>
 
-    <!-- <footer>
-        <p>&copy; 2025 Yanna Elizabeth Smid. All rights reserved.</p>
-    </footer> -->
+        <!-- Contact Information -->
+        <div class="contact-grid">
+
+            <a 
+               class="contact-item">
+                <div class="contact-icon">✉</div>
+                <div class="contact-info">
+                    <span>EMAIL</span>
+                    <p>Contact me via e-mail: yanna.e.smid@gmail.com</p>
+                </div>
+            </a>
+
+            <a href="https://www.linkedin.com/in/yanna-smid-885714228/"
+               target="_blank" rel="noopener noreferrer"
+               class="contact-item">
+                <div class="contact-icon">in</div>
+                <div class="contact-info">
+                    <span>LINKEDIN</span>
+                    <p>Let's connect professionally</p>
+                </div>
+            </a>
+
+            <a href="https://github.com/YannaSmid"
+               target="_blank" rel="noopener noreferrer"
+               class="contact-item">
+                <div class="contact-icon">⌘</div>
+                <div class="contact-info">
+                    <span>GITHUB</span>
+                    <p>Explore the code of my projects</p>
+                </div>
+            </a>
+
+            <div class="contact-item">
+                <div class="contact-icon">⌂</div>
+                <div class="contact-info">
+                    <span>LOCATION</span>
+                    <p>Leiden, Netherlands</p>
+                </div>
+            </div>
+
+        </div>
+
+        <!-- CV -->
+        <div class="cv-card">
+
+            <div class="cv-text">
+                <h3>Want to know more about me?</h3>
+                <p>Have a look at my CV for my education, experience and skills.</p>
+            </div>
+
+            <a href="documents/CV_Yanna_Smid.pdf"
+               class="cv-button"
+               download>
+                Download my CV ↓
+            </a>
+
+        </div>
+
+        <div class="contact-footer">
+            <p>Thanks for stopping by</p>
+        </div>
+
+    </div>
+
+</main>
+
+
 
     <script src="hamburger.js"></script>
+
 </body>
 </html>

@@ -24,6 +24,7 @@
                 <li><a href="index.html">Home</a></li>
                 <li><a href="about.html">About</a></li>
                 <li><a href="projects.html">Projects</a></li>
+                <li><a href="projects.html#research">Research</a></li>
                 <li><a href="contact.html">Contact</a></li>
             </ul>
         </button>
@@ -31,6 +32,7 @@
             <li><a href="index.html">Home</a></li>
             <li><a href="about.html">About</a></li>
             <li><a href="projects.html">Projects</a></li>
+            <li><a href="projects.html#research">Research</a></li>
             <li><a href="contact.html">Contact</a></li>
         </ul>
     </nav>
@@ -116,8 +118,6 @@
 
 <!-- HIGHLIGHTS -->
 
-
-
     <div class="slideshow-container">
     <!-- Full-width images with number and caption text -->
     <div class="mySlides fade">
@@ -157,15 +157,119 @@
     <span class="dot" onclick="currentSlide(2)"></span>
     <span class="dot" onclick="currentSlide(3)"></span>
     </div>
+
+<!-- RESEARCH & PUBLICATIONS -->
+<section id="research" class="research-section">
+
+    <h2>Research & Publications</h2>
+    <p class="research-intro">
+        A collection of research papers, reviews and academic work
+        I have written throughout my studies.
+    </p>
+
+    <!-- Research Papers -->
+    <div class="paper-category">
+        <h3>Research Papers</h3>
+
+        <div class="paper-list">
+
+            <article class="paper-card">
+                <div class="paper-info">
+                    <span class="paper-type">Research Paper</span>
+                    <h4>Mirror Mode in Fire Emblem: Beating Players at their own Game with Imitation and Reinforcement Learning</h4>
+                    <p class="paper-meta">2025 · Leiden University</p>
+                    <p class="paper-description">
+                        How Reinforcement Learning and Imitation Learning can be used to teach NPC's the strategy of a player.
+                    </p>
+                </div>
+
+                <div class="paper-actions">
+                    <a href="https://arxiv.org/abs/2512.11902"
+                       class="paper-link"
+                       target="_blank"
+                       rel="noopener noreferrer">
+                        View PDF ↗
+                    </a>
+                    <a href="papers/paper_mirror_mode.pdf"
+                       class="paper-download"
+                       download>
+                        Download ↓
+                    </a>
+                </div>
+            </article>
+
+            <article class="paper-card">
+                <div class="paper-info">
+                    <span class="paper-type">Research Paper</span>
+                    <h4>The Riddle Experiment: two groups are trying to solve a Black Story behind a screen, only one group is alive</h4>
+                    <p class="paper-meta">2024 · Leiden University</p>
+                    <p class="paper-description">
+                        Research in the cognitive abilities of OpenAI model GPT-4, by letting it solve black stories riddles.
+                    </p>
+                </div>
+
+                <div class="paper-actions">
+                    <a href="https://clinjournal.org/clinj/article/view/212"
+                       class="paper-link"
+                       target="_blank"
+                       rel="noopener noreferrer">
+                        View PDF ↗
+                    </a>
+                    <a href="papers/paper_riddle_experiment.pdf"
+                       class="paper-download"
+                       download>
+                        Download ↓
+                    </a>
+                </div>
+            </article>
+
+        </div>
+    </div>
+
+    <!-- Review Papers -->
+    <div class="paper-category">
+        <h3>Review Papers</h3>
+
+        <div class="paper-list">
+
+            <article class="paper-card">
+                <div class="paper-info">
+                    <span class="paper-type review-type">Literature Review</span>
+                    <h4>Diving Deeper into the Ocean of Animal Language with Deep Learning</h4>
+                    <p class="paper-meta">2023 · Leiden University</p>
+                    <p class="paper-description">
+                        The famous 7 papers assignment, where no more or less than 7 papers should exist about the reviewed topic. 
+                        This paper reviews how AI can be used to understand animal language and behavior. 
+                    </p>
+                </div>
+
+                <div class="paper-actions">
+                    <a href="papers/bioacoustics_with_DL.pdf"
+                       class="paper-link"
+                       target="_blank"
+                       rel="noopener noreferrer">
+                        View PDF ↗
+                    </a>
+                    <a href="papers/bioacoustics_with_DL.pdf"
+                       class="paper-download"
+                       download>
+                        Download ↓
+                    </a>
+                </div>
+            </article>
+
+        </div>
+    </div>
+
+</section>
+<!-- END RESEARCH & PUBLICATIONS -->
     
+
 <section id="projects" class="projects" >
     <h2>Projects</h2>
 
 
 <!-- Portfolio Gallery Grid -->
-
-<section class="year-2">
-<h3>Media Technology Year 2</h3>
 <div class="row">
   
   
@@ -298,13 +402,8 @@
 
 <!-- END GRID -->
 </div>
-</section>
 
 
-
-
-<section class="year-1">
-<h3>Media Technology Year 1</h3>
 <div class="row">
   
     <div class="column Unity C# Year1">
@@ -453,10 +552,7 @@
   </div>
 
 </div>
-</section>
 
-<section class="year-1">
-<h3>Computer Science Year 3</h3>
 <div class="row">
 
     <div class="column Unity C# Year1 Year2">
@@ -532,12 +628,15 @@
       </div>
 
 </div>
-</section>
+
 
 </section>
 
 
 <!-- END MAIN -->
+
+
+
 
 
 <script src="filter_script.js"></script>
