@@ -119,7 +119,7 @@ body {
 }
 
 .cta-btn:hover {
-    background-color: #9b5bc1;
+    background-color: #472b91;
 }
 
 /* Portfolio Section */
@@ -220,13 +220,11 @@ body {
     height: 400px; */
     width: 100vw;
     height: 60vh;
-   
     top: 0;
     left: 0;
     background-size: cover;
     background-position: center;
     background-repeat: no-repeat;
-    
     transition: opacity 1s ease-in-out;
     border-bottom: 4px solid #5f3db5;
   }
