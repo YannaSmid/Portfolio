@@ -515,13 +515,14 @@ figcaption {
     transition: transform 0.2s ease, box-shadow 0.2s ease;
 }
 
+.paper-info {
+    flex: 1;
+    min-width: 0;
+}
+
 .paper-card:hover {
     transform: translateY(-3px);
     box-shadow: 0 6px 18px rgba(30, 30, 47, 0.14);
-}
-
-.paper-info {
-    flex: 1;
 }
 
 .paper-type {
@@ -560,6 +561,7 @@ figcaption {
     flex-direction: column;
     gap: 10px;
     min-width: 125px;
+    flex-shrink: 0;
 }
 
 .paper-actions a {
@@ -591,9 +593,10 @@ figcaption {
 
 /* Responsive layout */
 @media screen and (max-width: 650px) {
-    .research-section {
-        padding: 40px 5%;
-    }
+    .research-section,
+    .research-section * {
+    box-sizing: border-box;
+}
 
     .paper-card {
         flex-direction: column;
