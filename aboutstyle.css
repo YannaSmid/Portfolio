@@ -7,14 +7,23 @@
 } */
 
 .container {
-    max-width: 90%;
-    min-width: 50%;
+    max-width: 800px;
     margin: 0 auto;
     margin-bottom: 50px;
 }
 
 .container .purple-text {
     color: #5f3db5;
+}
+
+/* Responsive layout */
+@media screen and (max-width: 900px) {
+    .container {
+    max-width: 90%;
+    margin: 0 auto;
+    margin-bottom: 50px;
+}
+
 }
 
 /* =================================
