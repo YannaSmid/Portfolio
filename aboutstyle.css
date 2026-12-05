@@ -7,10 +7,10 @@
 } */
 
 .container {
-    max-width: 800px;
+    max-width: 90%;
+    min-width: 50%;
     margin: 0 auto;
     margin-bottom: 50px;
-
 }
 
 .container .purple-text {
@@ -88,6 +88,8 @@ p {
     display: flex;
     justify-content: center;
     flex-wrap: wrap;
+    min-width: 40%;
+    max-width: 90%;
 }
 
 .skills-list li {
